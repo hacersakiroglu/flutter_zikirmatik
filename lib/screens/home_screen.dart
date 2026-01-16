@@ -11,9 +11,13 @@ class _HomeScreenState extends State<HomeScreen> {
   int _counter = 0;
 
   void _incrementCounter() {
-    setState(() {
-      _counter++;
-    });
+    _counter++;
+    setState(() {});
+  }
+
+  void _resetCounter() {
+    _counter = 0;
+    setState(() {});
   }
 
   @override
@@ -27,20 +31,19 @@ class _HomeScreenState extends State<HomeScreen> {
             Stack(
               alignment: Alignment.center,
               children: [
-                Image.asset('assets/images/pembis_zikirmatik.png',
-                    width: 300), //dosya yolunu doğru yazdığından emin ol
+                Image.asset('assets/images/pembis_zikirmatik.png', width: 300),
                 Positioned(
                   top: 40,
                   right: 120,
                   child: _counterText(),
                 ),
                 Positioned(
-                  bottom: 30,
+                  bottom: 25,
                   child: _incrementButton(),
                 ),
                 Positioned(
-                  right: 90,
-                  bottom: 90,
+                  right: 110,
+                  bottom: 100,
                   child: _resetButton(),
                 )
               ],
@@ -53,18 +56,11 @@ class _HomeScreenState extends State<HomeScreen> {
 
   GestureDetector _resetButton() {
     return GestureDetector(
-      onTap: () {
-        setState(() {
-          _counter = 0; // Burada da setState kullandım ekran sıfırı görsün
-        });
-      },
-      //onTap: () => print('Reset'), aynı mantık
+      onTap: _resetCounter,
       child: Container(
         width: 30,
         height: 30,
         decoration: BoxDecoration(
-          color: Colors
-              .transparent, //bunu eklemediğimde buton çalışmadı.widget seffaf olduğundan algılayamıyor.Flutter'da şeffaf alanların tıklanabilir olması içinmiş
           borderRadius: BorderRadius.circular(60),
         ),
       ),
@@ -74,12 +70,10 @@ class _HomeScreenState extends State<HomeScreen> {
   GestureDetector _incrementButton() {
     return GestureDetector(
       onTap: _incrementCounter,
-      //onTap: () => print('Clicked'), bu olduğunda arkada sadece clicked çıktısı geliyor ama ekranda ilerleme yoktu
       child: Container(
         width: 90,
         height: 90,
         decoration: BoxDecoration(
-          color: Colors.transparent,
           borderRadius: BorderRadius.circular(60),
         ),
       ),
@@ -88,7 +82,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   Text _counterText() {
     return Text(
-      _counter.toString(),
+      '$_counter',
       style: const TextStyle(
         fontFamily: 'Digital7',
         fontSize: 30,
@@ -97,3 +91,4 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 }
+
