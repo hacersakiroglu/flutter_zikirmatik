@@ -7,7 +7,6 @@ class HomeScreen extends StatefulWidget {
   State<HomeScreen> createState() => _HomeScreenState();
 }
 
-
 class _HomeScreenState extends State<HomeScreen> {
   int _counter = 0;
 
@@ -28,7 +27,8 @@ class _HomeScreenState extends State<HomeScreen> {
             Stack(
               alignment: Alignment.center,
               children: [
-                Image.asset('assets/images/pembis_zikirmatik.png', width: 300),//dosya yolunu doğru yazdığından emin ol
+                Image.asset('assets/images/pembis_zikirmatik.png',
+                    width: 300), //dosya yolunu doğru yazdığından emin ol
                 Positioned(
                   top: 40,
                   right: 120,
@@ -63,7 +63,8 @@ class _HomeScreenState extends State<HomeScreen> {
         width: 30,
         height: 30,
         decoration: BoxDecoration(
-          color: Colors.transparent,//bunu eklemediğimde buton çalışmadı.widget seffaf olduğundan algılayamıyor.Flutter'da şeffaf alanların tıklanabilir olması içinmiş
+          color: Colors
+              .transparent, //bunu eklemediğimde buton çalışmadı.widget seffaf olduğundan algılayamıyor.Flutter'da şeffaf alanların tıklanabilir olması içinmiş
           borderRadius: BorderRadius.circular(60),
         ),
       ),
