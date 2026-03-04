@@ -1,2 +1,3 @@
-Counter (Sayaç) Uygulaması yaptık
-Stateful Widget kavramını öğrenerek ekranımızda güncelleme yapmayı öğrendik
+Counter (Sayaç) Uygulaması 
+
+Stateful Widget kavramını öğrenerek ekranımızda güncelleme yapmayı öğrendim
