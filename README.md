@@ -1,18 +1,18 @@
 # Zikirmatik
 
-Pembe temalı, el zikirmatiği görünümünde sade bir sayaç uygulaması. Flutter ile yazıldı. Tek ekranda, dijital göstergeli ve fiziksel düğmeli klasik bir zikirmatiği taklit ediyor.
+A simple counter app styled like a handheld tally counter (zikirmatik), with a pink theme. Written in Flutter. On a single screen, it imitates a classic zikirmatik with a digital display and a physical-style button.
 
-## Özellikler
+## Features
 
-- Düğmeye basarak sayıyı artırma
-- Tek dokunuşla sıfırlama
-- Dijital sayaç yazı tipiyle gerçek zikirmatik hissi
-- Pembe tema ve özel çizilmiş zikirmatik görseli
-- iOS ve macOS'ta çalışır (Flutter ile Android'e de uyarlanabilir)
+- Increase the count by pressing the button
+- Reset with a single tap
+- Authentic zikirmatik feel with a digital counter font
+- Pink theme and custom-drawn zikirmatik artwork
+- Runs on iOS and macOS (can also be adapted to Android with Flutter)
 
-## Kurulum
+## Installation
 
-Gereksinimler: [Flutter](https://docs.flutter.dev/get-started/install) (Dart SDK 3.2.3 veya üzeri).
+Requirements: [Flutter](https://docs.flutter.dev/get-started/install) (Dart SDK 3.2.3 or higher).
 
 ```bash
 git clone https://github.com/hacersakiroglu/flutter_zikirmatik.git
@@ -21,43 +21,43 @@ flutter pub get
 flutter run
 ```
 
-`flutter run` çalıştığında bağlı cihazlar listelenir, birini seçin (iOS simülatörü, macOS vb.).
+When `flutter run` starts, connected devices are listed; choose one (iOS simulator, macOS, etc.).
 
-iOS simülatörü için önce `open -a Simulator` ile simülatörü açın.
+For the iOS simulator, first open it with `open -a Simulator`.
 
-## Proje Yapısı
+## Project Structure
 
 ```
 lib/
-├── main.dart               # Uygulama girişi
+├── main.dart               # App entry point
 └── screens/
-    └── home_screen.dart    # Zikirmatik ekranı (sayaç, düğmeler)
+    └── home_screen.dart    # Zikirmatik screen (counter, buttons)
 assets/
-├── images/                 # Zikirmatik görselleri
-└── fonts/                  # Nunito ve Digital-7 yazı tipleri
+├── images/                 # Zikirmatik images
+└── fonts/                  # Nunito and Digital-7 fonts
 ```
 
-## Kullanılan Teknolojiler
+## Technologies Used
 
-| Katman | Teknoloji |
+| Layer | Technology |
 |---|---|
-| Çatı | Flutter (Dart) |
-| Arayüz | Material, özel görseller |
-| Yazı tipleri | Nunito, Digital-7 |
+| Framework | Flutter (Dart) |
+| UI | Material, custom images |
+| Fonts | Nunito, Digital-7 |
 
-## Yol Haritası
+## Roadmap
 
-- [ ] Sayının uygulama kapanınca kaybolmaması (yerel kayıt)
-- [ ] Hedef sayı belirleme ve hedefe ulaşınca bildirim
-- [ ] Titreşim ve ses geri bildirimi
-- [ ] Zikir geçmişi
-- [ ] Koyu tema
+- [ ] Keep the count when the app is closed (local storage)
+- [ ] Set a target count and notify when it is reached
+- [ ] Haptic and sound feedback
+- [ ] Zikir history
+- [ ] Dark theme
 
-## Yazı Tipleri ve Görseller
+## Fonts and Images
 
-- [Nunito](https://fonts.google.com/specimen/Nunito) yazı tipi, SIL Open Font License altında kullanılmıştır.
-- Digital-7 yazı tipi kişisel kullanım için ücretsizdir.
+- The [Nunito](https://fonts.google.com/specimen/Nunito) font is used under the SIL Open Font License.
+- The Digital-7 font is free for personal use.
 
-## Geliştirici
+## Developer
 
-**Hacer Sakiroglu**, Yazılım Mühendisliği
+**Hacer Sakiroglu**, Software Engineering
